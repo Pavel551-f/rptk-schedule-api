@@ -24,6 +24,1179 @@
           ]
         }
       }
+    },
+    "2:2026-12-11": {
+      "dayName": "Пятница",
+      "fileUrl": "https://polytech-rzn.ru/doc/schedule/shab/file/20261211153316shabulina25.xlsx",
+      "byGroup": {
+        "26": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "МДК.02.02 Экономика организации",
+              "teacher": "Пименова Н.Н.",
+              "room": "35"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Физическая культура",
+              "teacher": "Стерлигов Д.В.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "МДК.04.01 Диагностирование деталей",
+              "teacher": "узлов, изделий и систем транспортного электрооборудования и автоматики, Ванцов В.И.",
+              "room": ""
+            }
+          ]
+        },
+        "27": {
+          "status": "ПП",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "ПП",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        },
+        "34": {
+          "status": "День самоподготовки",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "День самоподготовки",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        },
+        "405": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Иностранный язык",
+              "teacher": "Гужвина В.В., Третьякова Г.Г.",
+              "room": "70 / 41б"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Математика",
+              "teacher": "Белова Т.В.",
+              "room": "32"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Основы финансовой грамотности",
+              "teacher": "Пименова Н.Н.",
+              "room": "35"
+            }
+          ]
+        },
+        "410": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 2,
+              "lessonTo": 2,
+              "subject": "УП Цыганов Н.И.",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        },
+        "503": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "МДК.03.02 Технология разработки управляющих программ для станков с числовым программным управлением",
+              "teacher": "Дмитриев М.Д.",
+              "room": "34"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Математика",
+              "teacher": "Белова Т.В.",
+              "room": "34"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "История",
+              "teacher": "Коломойцева Н.В.",
+              "room": "10"
+            }
+          ]
+        },
+        "603": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "УП Симаков В.В.",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        },
+        "604": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Русский язык",
+              "teacher": "Беликова Н.Ю.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 2,
+              "lessonTo": 2,
+              "subject": "Обществознание",
+              "teacher": "Сафронова Г.А.",
+              "room": "41а"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Химия",
+              "teacher": "Косырева Т.С.",
+              "room": "40"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Введение в профессию",
+              "teacher": "Скарандаева К.В.",
+              "room": "64"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Информатика",
+              "teacher": "Скарандаева К.В.",
+              "room": "64"
+            }
+          ]
+        },
+        "605": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Ларюшин И.М.",
+              "room": "60"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Русский язык",
+              "teacher": "Беликова Н.Ю.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 4,
+              "lessonTo": 4,
+              "subject": "Литература",
+              "teacher": "Беликова Н.Ю.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Математика",
+              "teacher": "Белова Т.В.",
+              "room": "33"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Иностранный язык",
+              "teacher": "Гужвина В.В., Третьякова Г.Г.",
+              "room": "70 / 41б"
+            }
+          ]
+        },
+        "610": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Математика",
+              "teacher": "Белова Т.В.",
+              "room": "33"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Физическая культура",
+              "teacher": "Замятина Д.О.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Ларюшин И.М.",
+              "room": "60"
+            }
+          ]
+        },
+        "611": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Физика",
+              "teacher": "Пылаева О.Н.",
+              "room": "20"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "История",
+              "teacher": "Новикова С.В.",
+              "room": "30"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Химия",
+              "teacher": "Косырева Т.С.",
+              "room": "40"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "География",
+              "teacher": "Новикова С.В.",
+              "room": "30"
+            }
+          ]
+        },
+        "612": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Физическая культура",
+              "teacher": "Стерлигов Д.В.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Физика",
+              "teacher": "Пылаева О.Н.",
+              "room": "20"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "География",
+              "teacher": "Новикова С.В.",
+              "room": "30"
+            }
+          ]
+        },
+        "618в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Грачева И.В.",
+              "room": "61а"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Обществознание",
+              "teacher": "Сафронова Г.А.",
+              "room": "41а"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Информатика",
+              "teacher": "Пылаева О.Н., Митрохина М.В.",
+              "room": "31 / 62"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Химия",
+              "teacher": "Косырева Т.С.",
+              "room": "40"
+            }
+          ]
+        },
+        "619в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "История",
+              "teacher": "Коломойцева Н.В.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Грачева И.В.",
+              "room": "61а"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Русский язык",
+              "teacher": "Беликова Н.Ю.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Информатика",
+              "teacher": "Пылаева О.Н., Митрохина М.В.",
+              "room": "31 / 62"
+            }
+          ]
+        },
+        "620в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "История",
+              "teacher": "Новикова С.В.",
+              "room": "30"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Русский язык",
+              "teacher": "Коломойцева Н.В.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Грачева И.В.",
+              "room": "61а"
+            }
+          ]
+        },
+        "621в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Обществознание",
+              "teacher": "Сафронова Г.А.",
+              "room": "41а"
+            },
+            {
+              "lessonFrom": 2,
+              "lessonTo": 2,
+              "subject": "Информатика",
+              "teacher": "Добашина Е.Ю., Митрохина М.В.",
+              "room": "21 / 62"
+            }
+          ]
+        },
+        "419в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Организация и ведение коммерческой деятельности",
+              "teacher": "Пименова Н.Н.",
+              "room": "35"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Физическая культура",
+              "teacher": "Стерлигов Д.В.",
+              "room": "с/з"
+            }
+          ]
+        },
+        "420в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Физическая культура",
+              "teacher": "Колосов К.В.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Материаловедение",
+              "teacher": "Шлыгина Л.А.",
+              "room": "32"
+            }
+          ]
+        },
+        "421в": {
+          "status": "ПП",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "ПП",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        }
+      }
+    },
+    "1:2026-12-14": {
+      "dayName": "Понедельник",
+      "fileUrl": "https://polytech-rzn.ru/doc/schedule/soln/file/20261211161750solnechnaya6.xlsx",
+      "byGroup": {
+        "22": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Физическая культура",
+              "teacher": "Зотова Г.М.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "МДК 02.01 Основы диагностики и обнаружения отказов и дефектов электронных приборов и устройств",
+              "teacher": "Зубченко М.В.",
+              "room": "3"
+            },
+            {
+              "lessonFrom": 12,
+              "lessonTo": 12,
+              "subject": "Экономика организации",
+              "teacher": "Губанов Р.С.",
+              "room": "2"
+            }
+          ]
+        },
+        "23": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "МДК 02.01 Технология разработки программного обеспечения",
+              "teacher": "Калашникова В.В., на Шабулина",
+              "room": ""
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "МДК 02.01 Технология разработки программного обеспечения",
+              "teacher": "Калашникова В.В., на Шабулина",
+              "room": ""
+            }
+          ]
+        },
+        "24": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Трудоустройство и профессиональная адаптация специалиста",
+              "teacher": "Кузнецова А.В., библ.",
+              "room": ""
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "Физическая культура",
+              "teacher": "Сафронова А.Ю",
+              "room": "с/з"
+            }
+          ]
+        },
+        "31": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Физическая культура",
+              "teacher": "Зотова Г.М.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "teacher": "Гурина О.С./ Лебедева В.М.",
+              "room": "15"
+            }
+          ]
+        },
+        "32": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Физическая культура",
+              "teacher": "Зотова Г.М.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "МДК 02.03 Математическое моделирование",
+              "teacher": "Бузынина А.С.",
+              "room": "8"
+            }
+          ]
+        },
+        "407": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "МДК 01.01 Разработка программных модулей",
+              "teacher": "Гагина Т.А., МП1",
+              "room": ""
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "МДК 01.02 Поддержка и тестирование программных модулей",
+              "teacher": "Седов И.А.",
+              "room": "6"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "УП 11",
+              "teacher": "Набатчикова И.А., МП2",
+              "room": ""
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "УП 11",
+              "teacher": "Набатчикова И.А., МП2",
+              "room": ""
+            }
+          ]
+        },
+        "408": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "УП 11",
+              "teacher": "Набатчикова И.А., МП2",
+              "room": ""
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "МДК 01.01 Разработка программных модулей",
+              "teacher": "Гагина Т.А., МП1",
+              "room": ""
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "МДК 01.02 Поддержка и тестирование программных модулей",
+              "teacher": "Седов И.А.",
+              "room": "6"
+            }
+          ]
+        },
+        "413": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Организация предпринимательской деятельности",
+              "teacher": "Косякова И.Н.",
+              "room": "2"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "МДК 04.02 Основы анализа бухгалтерской отчетности",
+              "teacher": "Косякова И.Н.",
+              "room": "2"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "teacher": "Гурина О.С./ Петрова Е.И.",
+              "room": "13"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "teacher": "Бодунова И.А.",
+              "room": "2"
+            }
+          ]
+        },
+        "414": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "УП 03",
+              "teacher": "Кочнева М.А.",
+              "room": "12"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Иностранный язык в профессиональной деятельности (вся группа)",
+              "teacher": "Рагимова В.А.",
+              "room": "9"
+            }
+          ]
+        },
+        "501": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Физическая культура",
+              "teacher": "Сафронова А.Ю",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Русский язык",
+              "teacher": "Меркулова Н.А.",
+              "room": "5"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "История",
+              "teacher": "Набатчиков А.Д.",
+              "room": "1"
+            },
+            {
+              "lessonFrom": 11,
+              "lessonTo": 11,
+              "subject": "Обще",
+              "teacher": "Набатчиков А.Д.",
+              "room": "1"
+            }
+          ]
+        },
+        "502": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Физика 9.00 Семёнкин В.И. каб. 3",
+              "teacher": "",
+              "room": ""
+            }
+          ]
+        },
+        "506": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "УП 04",
+              "teacher": "Холопов В.П.",
+              "room": "21"
+            }
+          ]
+        },
+        "507": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "МДК 02.04 Разработка веб-приложений",
+              "teacher": "Сопова Л.А.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "Операционные системы и среды",
+              "teacher": "Ашурова П.М.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 11,
+              "lessonTo": 11,
+              "subject": "Компьютерная графика",
+              "teacher": "Ашурова П.М., МП1",
+              "room": ""
+            }
+          ]
+        },
+        "508": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "teacher": "подгр. Петровой Е.И.",
+              "room": "13"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "Архитектура аппаратных средств",
+              "teacher": "Гагин Ю.А.",
+              "room": "9"
+            },
+            {
+              "lessonFrom": 11,
+              "lessonTo": 11,
+              "subject": "Компьютерная графика",
+              "teacher": "Сёмина В.Н., МП2",
+              "room": ""
+            }
+          ]
+        },
+        "509": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "УП 04",
+              "teacher": "Марутян Н.М.",
+              "room": "17"
+            }
+          ]
+        },
+        "514": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Физическая культура",
+              "teacher": "Зотова Г.М.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Русский язык в профессиональной деятельности",
+              "teacher": "Новичкова Н.В.",
+              "room": "1"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "Компьютерная обработка документов",
+              "teacher": "Данковская Е.В.",
+              "room": "12"
+            }
+          ]
+        },
+        "601": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Основы электротехники и электроники",
+              "teacher": "Кебец М.Н.",
+              "room": "4"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "История",
+              "teacher": "Набатчиков А.Д.",
+              "room": "8"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Литература",
+              "teacher": "Меркулова Н.А.",
+              "room": "14"
+            },
+            {
+              "lessonFrom": 6,
+              "lessonTo": 6,
+              "subject": "Русский язык",
+              "teacher": "Меркулова Н.А.",
+              "room": "14"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Ляховец А.Г.",
+              "room": ""
+            }
+          ]
+        },
+        "602": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "История",
+              "teacher": "Набатчиков А.Д.",
+              "room": "8"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Ляховец А.Г.",
+              "room": "16"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Информатика",
+              "teacher": "Панушко М.А.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Основы электротехники и электроники",
+              "teacher": "Кебец М.Н.",
+              "room": "4"
+            }
+          ]
+        },
+        "606": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Математика",
+              "teacher": "Игнатьева Е.Е.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Меркулова Н.А.",
+              "room": "14"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Иностранный язык",
+              "teacher": "Лебедева В.М./ Рагимова В.А., Акт.зал",
+              "room": ""
+            },
+            {
+              "lessonFrom": 6,
+              "lessonTo": 6,
+              "subject": "Химия",
+              "teacher": "Злобина Л.С.",
+              "room": "5"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "История",
+              "teacher": "Данковская Е.В.",
+              "room": "12"
+            }
+          ]
+        },
+        "607": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Математика",
+              "teacher": "Лукьянова А.П.",
+              "room": "9"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Математика",
+              "teacher": "Лукьянова А.П.",
+              "room": "9"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Литература",
+              "teacher": "Новичкова Н.В.",
+              "room": "1"
+            }
+          ]
+        },
+        "608": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Литература",
+              "teacher": "Новичкова Н.В.",
+              "room": "1"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Русский язык",
+              "teacher": "Новичкова Н.В.",
+              "room": "1"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Физика",
+              "teacher": "Бузынина А.С.",
+              "room": "8"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Физика",
+              "teacher": "Бузынина А.С.",
+              "room": "8"
+            }
+          ]
+        },
+        "609": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Ляховец А.Г.",
+              "room": "16"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Физическая культура",
+              "teacher": "Сафронова А.Ю",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Химия",
+              "teacher": "Злобина Л.С.",
+              "room": "5"
+            },
+            {
+              "lessonFrom": 6,
+              "lessonTo": 6,
+              "subject": "Иностранный язык",
+              "teacher": "Лебедева В.М./ Рагимова В.А., Акт.зал",
+              "room": ""
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Физика",
+              "teacher": "Семёнкин В.И.",
+              "room": "3"
+            }
+          ]
+        },
+        "613": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Биология",
+              "teacher": "Злобина Л.С.",
+              "room": "5"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Математика",
+              "teacher": "Игнатьева Е.Е.",
+              "room": "11"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Литература",
+              "teacher": "Новичкова Н.В.",
+              "room": "2"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Физическая культура",
+              "teacher": "Сафронова А.Ю",
+              "room": "с/з"
+            }
+          ]
+        },
+        "614": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Основы безопасности и защиты Родины",
+              "teacher": "Меркулова Н.А.",
+              "room": "14"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Биология",
+              "teacher": "Злобина Л.С.",
+              "room": "5"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Математика",
+              "teacher": "Игнатьева Е.Е.",
+              "room": "11"
+            }
+          ]
+        },
+        "623": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 1,
+              "lessonTo": 1,
+              "subject": "Физическая культура",
+              "teacher": "Зотова Г.М.",
+              "room": "с/з"
+            },
+            {
+              "lessonFrom": 3,
+              "lessonTo": 3,
+              "subject": "Информатика",
+              "teacher": "Панушко М.А.",
+              "room": "10"
+            },
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "Основы электротехники и электроники",
+              "teacher": "Кебец М.Н.",
+              "room": "4"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "История",
+              "teacher": "Набатчиков А.Д., Акт.зал",
+              "room": ""
+            }
+          ]
+        },
+        "517в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "Архитектура аппаратных средств",
+              "teacher": "Гагин Ю.А.",
+              "room": "16"
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "Основы алгоритмизации и программирования",
+              "teacher": "Гагина Т.А., МП1",
+              "room": ""
+            }
+          ]
+        },
+        "417в": {
+          "status": "Учебный день",
+          "items": [
+            {
+              "lessonFrom": 5,
+              "lessonTo": 5,
+              "subject": "МДК 01.02 Поддержка и тестирование программных модулей",
+              "teacher": "Седов И.А.",
+              "room": "6"
+            },
+            {
+              "lessonFrom": 7,
+              "lessonTo": 7,
+              "subject": "МДК 01.01 Разработка программных модулей",
+              "teacher": "Гагина Т.А., МП1",
+              "room": ""
+            },
+            {
+              "lessonFrom": 9,
+              "lessonTo": 9,
+              "subject": "МДК 11.01 Технология разработки и защиты баз данных",
+              "teacher": "Набатчикова И.А., МП1",
+              "room": ""
+            }
+          ]
+        }
+      }
     }
   }
 }
