@@ -76,6 +76,12 @@ function getDayNameRu(dateStr) {
   return names[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] || "";
 }
 
+function sortGroupsSmart(groups) {
+  return [...new Set(groups)].sort((a, b) =>
+    a.localeCompare(b, "ru", { numeric: true, sensitivity: "base" })
+  );
+}
+
 function enrichItemWithBells(item, bellType) {
   const grid = BELL_SCHEDULES[bellType];
   const allLessons = [...grid.shift1, ...grid.shift2];
@@ -123,11 +129,10 @@ export default function handler(req, res) {
   const url = new URL(req.url || "/", `https://${host}`);
 
   const campus = String(url.searchParams.get("campus") || "2").trim();
-  const defaultGroup = campus === "2" ? "420в" : "601";
-  const group = String(url.searchParams.get("group") || defaultGroup).trim().toLowerCase();
   const mode = String(url.searchParams.get("mode") || "auto").trim().toLowerCase();
   const requestedDate = String(url.searchParams.get("date") || "").trim();
 
+  // По умолчанию берём 1-й час по МСК
   const nowMsk = new Date(Date.now() + 3 * 60 * 60 * 1000);
   const pad = (n) => String(n).padStart(2, "0");
   const todayDate = `${nowMsk.getUTCFullYear()}-${pad(nowMsk.getUTCMonth() + 1)}-${pad(nowMsk.getUTCDate())}`;
@@ -135,11 +140,16 @@ export default function handler(req, res) {
   const store = loadSchedulesData();
   const byCampusDate = store.byCampusDate || {};
 
-  const availableDates = Object.keys(byCampusDate)
-    .filter((k) => k.startsWith(`${campus}:`))
-    .map((k) => k.slice(campus.length + 1))
-    .sort();
+  // Берём только записи с реальным fileUrl из парсера, чтобы старые пустые/тестовые блоки не мешали
+  const campusEntries = Object.entries(byCampusDate)
+    .filter(([key, val]) => key.startsWith(`${campus}:`) && Boolean(val && val.fileUrl))
+    .map(([key, val]) => ({
+      date: key.slice(campus.length + 1),
+      block: val
+    }))
+    .sort((a, b) => a.date.localeCompare(b.date));
 
+  const availableDates = campusEntries.map((e) => e.date);
   const latestPublishedDate = availableDates[availableDates.length - 1] || todayDate;
 
   let selectedDate = todayDate;
@@ -156,7 +166,23 @@ export default function handler(req, res) {
     resolvedMode = selectedDate > todayDate ? "auto_next_published" : "auto_today";
   }
 
-  const dayBlock = byCampusDate[`${campus}:${selectedDate}`] || null;
+  const selectedEntry =
+    campusEntries.find((e) => e.date === selectedDate) ||
+    campusEntries[campusEntries.length - 1] ||
+    null;
+  const dayBlock = selectedEntry?.block || byCampusDate[`${campus}:${selectedDate}`] || null;
+
+  // Собираем список групп из выбранного дня (а если пусто — из всех доступных дней корпуса)
+  const dayGroups = Object.keys(dayBlock?.byGroup || {});
+  const fallbackGroups = campusEntries.flatMap((e) => Object.keys(e.block?.byGroup || {}));
+  const availableGroups = sortGroupsSmart(dayGroups.length ? dayGroups : fallbackGroups);
+
+  const rawGroupParam = String(url.searchParams.get("group") || "").trim().toLowerCase();
+  const defaultGroup = availableGroups.includes("420в")
+    ? "420в"
+    : availableGroups[0] || (campus === "2" ? "420в" : "601");
+  const group = rawGroupParam || defaultGroup;
+
   const rawEntry = dayBlock?.byGroup?.[group] || null;
 
   const bellType = getBellTypeForDate(selectedDate);
@@ -203,7 +229,8 @@ export default function handler(req, res) {
     controls: {
       mode: resolvedMode,
       canToggleToday: true,
-      availableDates
+      availableDates,
+      availableGroups
     }
   };
 
@@ -213,6 +240,7 @@ export default function handler(req, res) {
       {
         campus,
         group,
+        availableGroups,
         todayDate,
         latestPublishedDate,
         availableDates,
