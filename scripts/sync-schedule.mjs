@@ -37,6 +37,9 @@ function extractDateFromRows(rows, fallbackUrl) {
     .map((r) => (Array.isArray(r) ? r.join(" ") : ""))
     .join(" ");
 
+  const fileMatch = String(fallbackUrl || "").match(/\/(20\d{2})(\d{2})(\d{2})\d{6}/);
+  const fallbackYear = fileMatch ? fileMatch[1] : String(new Date().getUTCFullYear());
+
   // 1. Формат ДД.ММ.ГГГГ или ДД.ММ.ГГ
   const dotMatch = flatText.match(/\b(\d{1,2})\.(\d{1,2})\.(20\d{2}|\d{2})\b/);
   if (dotMatch) {
@@ -46,25 +49,25 @@ function extractDateFromRows(rows, fallbackUrl) {
     return `${yyyy}-${mm}-${dd}`;
   }
 
-  // 2. Формат «14 декабря 2026»
+  // 2. Формат «14 декабря 2026» или «на 15-е декабря» (с опциональным годом)
   const ruMatch = flatText.toLowerCase().match(
-    /\b(\d{1,2})\s+(января|февраля|феврале|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+(20\d{2})\b/
+    /(?:\bна\s+)?(\d{1,2})(?:-(?:е|го|й))?\s+(января|февраля|феврале|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)(?:\s+(20\d{2}))?\b/
   );
   if (ruMatch) {
     const dd = ruMatch[1].padStart(2, "0");
     const mm = MONTHS_RU[ruMatch[2]];
-    const yyyy = ruMatch[3];
+    const yyyy = ruMatch[3] || fallbackYear;
     if (mm) return `${yyyy}-${mm}-${dd}`;
   }
 
   // 3. Запасной вариант: дата из префикса файла YYYYMMDDHHMMSS
-  const fileMatch = String(fallbackUrl || "").match(/\/(20\d{2})(\d{2})(\d{2})\d{6}/);
   if (fileMatch) {
     return `${fileMatch[1]}-${fileMatch[2]}-${fileMatch[3]}`;
   }
 
   return null;
 }
+
 
 function parseCellText(rawText) {
   const cleaned = String(rawText || "").replace(/\s+/g, " ").trim();
