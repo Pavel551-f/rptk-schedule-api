@@ -91,8 +91,27 @@ function parseCellText(rawText) {
   return { subject, teacher: teachers.join(", "), room: rooms.join(" / ") };
 }
 
+async function fetchWithTimeout(url, timeoutMs = 15000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Referer": "https://polytech-rzn.ru/"
+      }
+    });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function parseXlsxUrl(fileUrl, campus) {
-  const res = await fetch(fileUrl);
+  const res = await fetchWithTimeout(fileUrl);
   if (!res.ok) throw new Error(`HTTP ${res.status} при скачивании ${fileUrl}`);
 
   const buf = await res.arrayBuffer();
@@ -182,10 +201,13 @@ async function parseXlsxUrl(fileUrl, campus) {
 }
 
 async function discoverUrlsFromPage(pageUrl) {
-  const res = await fetch(pageUrl);
+  const res = await fetchWithTimeout(pageUrl);
   if (!res.ok) throw new Error(`HTTP ${res.status} при открытии ${pageUrl}`);
   const html = await res.text();
-  const matches = [...html.matchAll(/Skachat\(\s*["']([^"']+\.xlsx)["']\s*\)/gi)].map((m) => m[1]);
+  const matches = [
+    ...html.matchAll(/(?:Skachat|OpenWordOrExcel)\(\s*["']([^"']+\.xlsx)["']\s*\)/gi)
+  ].map((m) => new URL(m[1].trim(), pageUrl).toString());
+
   return {
     shabUrl: matches.find((u) => u.includes("/shab/") || u.includes("shabulina")) || "",
     solnUrl: matches.find((u) => u.includes("/soln/") || u.includes("solnechnaya")) || ""
