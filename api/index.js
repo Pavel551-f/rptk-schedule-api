@@ -132,7 +132,7 @@ export default function handler(req, res) {
   const mode = String(url.searchParams.get("mode") || "auto").trim().toLowerCase();
   const requestedDate = String(url.searchParams.get("date") || "").trim();
 
-  // По умолчанию берём 1-й час по МСК
+  // По умолчанию берём время по МСК (UTC+3)
   const nowMsk = new Date(Date.now() + 3 * 60 * 60 * 1000);
   const pad = (n) => String(n).padStart(2, "0");
   const todayDate = `${nowMsk.getUTCFullYear()}-${pad(nowMsk.getUTCMonth() + 1)}-${pad(nowMsk.getUTCDate())}`;
