@@ -68,7 +68,6 @@ function extractDateFromRows(rows, fallbackUrl) {
   return null;
 }
 
-
 function parseCellText(rawText) {
   const cleaned = String(rawText || "").replace(/\s+/g, " ").trim();
   if (!cleaned) return null;
@@ -230,9 +229,13 @@ async function main() {
   const pageUrl = (process.env.SCHEDULE_PAGE_URL || "").trim();
 
   if (pageUrl && (!shabUrl || !solnUrl)) {
-    const found = await discoverUrlsFromPage(pageUrl);
-    if (!shabUrl) shabUrl = found.shabUrl;
-    if (!solnUrl) solnUrl = found.solnUrl;
+    try {
+      const found = await discoverUrlsFromPage(pageUrl);
+      if (!shabUrl) shabUrl = found.shabUrl;
+      if (!solnUrl) solnUrl = found.solnUrl;
+    } catch (err) {
+      console.warn(`Не удалось просканировать страницу расписания ${pageUrl}: ${err.message}`);
+    }
   }
 
   const sources = [
@@ -240,15 +243,26 @@ async function main() {
     { campus: "1", url: solnUrl }
   ].filter((s) => Boolean(s.url));
 
+  let updatedCount = 0;
+
   for (const src of sources) {
-    const parsed = await parseXlsxUrl(src.url, src.campus);
-    const key = `${src.campus}:${parsed.date}`;
-    byCampusDate[key] = {
-      dayName: parsed.dayName,
-      fileUrl: parsed.fileUrl,
-      byGroup: parsed.byGroup
-    };
-    console.log(`Обновлено ${key} (${parsed.dayName}), групп: ${Object.keys(parsed.byGroup).length}`);
+    try {
+      const parsed = await parseXlsxUrl(src.url, src.campus);
+      const key = `${src.campus}:${parsed.date}`;
+      byCampusDate[key] = {
+        dayName: parsed.dayName,
+        fileUrl: parsed.fileUrl,
+        byGroup: parsed.byGroup
+      };
+      updatedCount++;
+      console.log(`Обновлено ${key} (${parsed.dayName}), групп: ${Object.keys(parsed.byGroup).length}`);
+    } catch (err) {
+      console.warn(`Пропуск источника (${src.url}): ${err.message}`);
+    }
+  }
+
+  if (updatedCount === 0 && sources.length > 0) {
+    throw new Error("Ни один источник расписания не удалось загрузить или распарсить.");
   }
 
   const nextJson = JSON.stringify({ byCampusDate }, null, 2) + "\n";
